@@ -14,5 +14,4 @@ JavaScript, Node.js, HTML and CSS, REST APIs, Stellar and Bittensor.
 
 ## Contact
 
-- X: [@sam_crasy](https://x.com/sam_crasy)
 - Telegram: [@sam_crasy](https://t.me/sam_crasy)
